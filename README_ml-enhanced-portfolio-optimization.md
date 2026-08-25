@@ -255,7 +255,7 @@ ml-enhanced-portfolio-optimization/
 pip install -r requirements.txt
 ```
 
-Suggested `requirements.txt`:
+`requirements.txt`:
 
 ```text
 numpy
