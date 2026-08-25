@@ -240,14 +240,14 @@ The traditional and ML scripts produce:
 ```text
 ml-enhanced-portfolio-optimization/
 ├── README.md
-├── portfolio\_optimization.py
-├── ml\_portfolio\_optimization.py 
+├── portfolio_optimization.py
+├── ml_portfolio_optimization.py 
 └── requirements.txt
 ```
 
-`portfolio\_optimization.py` contains the traditional Markowitz framework.
+`portfolio_optimization.py` contains the traditional Markowitz framework.
 
-`ml\_portfolio\_optimization.py` extends the framework with machine-learning forecasts.
+`ml_portfolio_optimization.py` extends the framework with machine-learning forecasts.
 
 ## Installation
 
